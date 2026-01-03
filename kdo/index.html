@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Bonne Année Sylviane & Moussa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Background animé amélioré -->
+    <div class="animated-bg">
+        <div class="bubble bubble-1"></div>
+        <div class="bubble bubble-2"></div>
+        <div class="bubble bubble-3"></div>
+        <div class="bubble bubble-4"></div>
+        <div class="bubble bubble-5"></div>
+        <div class="bubble bubble-6"></div>
+        <div class="bubble bubble-7"></div>
+        <div class="bubble bubble-8"></div>
+        <div class="bubble bubble-9"></div>
+        <div class="bubble bubble-10"></div>
+        <div class="floating-heart"><i class="fas fa-heart"></i></div>
+        <div class="floating-heart"><i class="fas fa-heart"></i></div>
+        <div class="floating-heart"><i class="fas fa-heart"></i></div>
+    </div>
+
+    <div class="container">
+        <!-- Section d'introduction -->
+        <header class="hero-section">
+            <div class="hero-content">
+                <h1 class="main-title">Bonne Année 2026</h1>
+                <h2 class="couple-names">Sylviane & Moussa</h2>
+                <p class="subtitle">Que cette nouvelle année vous apporte bonheur, santé et amour</p>
+                <div class="heart-animation">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="scroll-indicator">
+                    <span>Découvrez nos vœux</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Section message personnalisé -->
+        <section class="message-section">
+            <div class="message-container">
+                <div class="message-header">
+                    <h2>Un message spécial pour vous</h2>
+                    <div class="floral-divider">
+                        <i class="fas fa-leaf"></i>
+                        <i class="fas fa-seedling"></i>
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                </div>
+                <div class="message-content">
+                    <p>Chers <strong>Sylviane</strong> et <strong>Moussa</strong>,</p>
+                    <p>En cette nouvelle année qui commence, je vous souhaite du fond du cœur une année remplie de joie, de tendresse et de moments précieux partagés ensemble.</p>
+                    <p>Que votre amour continue de s'épanouir comme les plus belles fleurs , et que chaque jour qui passe renforce les liens qui vous unissent.</p>
+                    <p>Que la santé, la prospérité et le bonheur soient vos compagnons tout au long de cette nouvelle année. y’aura des moments difficiles on fait pas sans</p>
+                    <p>Le plus dur reste à venir tout sépend de ce que vous faites de vos moments passés ensemble et de ce qui compte réellement.</p>
+                    <p class="signature">Avec toute mon affection soyez heureux</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section galerie de fleurs 3D -->
+        <section class="flowers-section">
+            <h2 class="section-title">Des fleurs pour votre bonheur</h2>
+            <p class="section-subtitle">Chaque fleur représente un vœu pour votre année</p>
+            
+            <div class="flowers-container">
+                <!-- Les fleurs 3D seront générées par JavaScript ici -->
+                <div id="flower-canvas">
+                    <!-- Fallback pour mobiles -->
+                    <div class="mobile-flowers">
+                        <div class="mobile-flower"><i class="fas fa-spa"></i></div>
+                        <div class="mobile-flower"><i class="fas fa-leaf"></i></div>
+                        <div class="mobile-flower"><i class="fas fa-seedling"></i></div>
+                        <div class="mobile-flower"><i class="fas fa-feather-alt"></i></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flower-meanings">
+                <div class="meaning">
+                    <div class="meaning-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Rose - Amour</h3>
+                    <p>Pour un amour toujours florissant</p>
+                </div>
+                <div class="meaning">
+                    <div class="meaning-icon"><i class="fas fa-sun"></i></div>
+                    <h3>Tournesol - Joie</h3>
+                    <p>Pour des journées ensoleillées</p>
+                </div>
+                <div class="meaning">
+                    <div class="meaning-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Orchidée - Élégance</h3>
+                    <p>Pour une vie pleine de grâce</p>
+                </div>
+                <div class="meaning">
+                    <div class="meaning-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Lys - Pureté</h3>
+                    <p>Pour des sentiments sincères</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section souvenirs -->
+        <section class="memories-section">
+            <h2 class="section-title">Mes meilleurs vœux pour vous</h2>
+            <div class="wishes-container">
+                <div class="wish-card">
+                    <div class="wish-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Un avenir heureux</h3>
+                    <p>Que votre quotidien soit toujours remplie de rires et de tendresse.</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Une santé de fer</h3>
+                    <p>Que la vitalité et le bienêtre soient vos alliés chaque jour.</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Un amour éternel</h3>
+                    <p>Que votre lien ne cesse de grandir et de s'embellir avec le temps.</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon">
+                        <i class="fas fa-laugh-beam"></i>
+                    </div>
+                    <h3>Des moments joyeux</h3>
+                    <p>Que chaque instant passé ensemble soit un souvenir précieux.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section contact / carte virtuelle -->
+        <section class="card-section">
+            <div class="card-container">
+                <div class="new-year-card">
+                    <div class="card-front">
+                        <div class="card-header">
+                            <h3>Bonne Année</h3>
+                            <h4>Sylviane & Moussa</h4>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-flower">
+                                <i class="fas fa-spa"></i>
+                            </div>
+                            <p class="card-message">
+                                Que 2026 soit une année merveilleuse pour vous deux, remplie de bonheur, de réussite et d'amour.
+                            </p>
+                        </div>
+                        <div class="card-footer">
+                            <p>Cliquez pour retourner la carte</p>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <div class="card-back-content">
+                            <h3>Mes Vœux les plus sincères</h3>
+                            <p>Pour Sylviane et Moussa,</p>
+                            <p>En cette nouvelle année, je forme des vœux sincères pour votre bonheur, votre santé et votre épanouissement personnel et commun.</p>
+                            <p>Que chaque jour vous apporte son lot de joies et de belles surprises.</p>
+                            <div class="card-signature">
+                                <p>Avec toute mon affection soyez heureux</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-message">
+                    <h3>Une pensée spéciale pour vous deux</h3>
+                    <p>Ce site a été créé pour vous souhaiter une merveilleuse année 2026.</p>
+                </div>
+                <div class="footer-names">
+                    <h2>Sylviane & Moussa</h2>
+                    <p>Que votre amour continue d'illuminer votre vie</p>
+                </div>
+                <div class="footer-icons">
+                    <div class="icon-circle"><i class="fas fa-heart"></i></div>
+                    <div class="icon-circle"><i class="fas fa-star"></i></div>
+                    <div class="icon-circle"><i class="fas fa-dove"></i></div>
+                </div>
+                <div class="copyright">
+                    <p>© 2026 - Tous mes vœux de bonheur</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Effets de confettis -->
+    <div id="confetti-container"></div>
+
+    <!-- Musique d'ambiance optionnelle -->
+    <div class="audio-control">
+        <button id="music-toggle">
+            <i class="fas fa-music"></i>
+            <span class="music-text">Musique</span>
+        </button>
+        <audio id="background-music" loop preload="metadata">
+            <source src="assets/music/piano.mp3" type="audio/mpeg">
+            Votre navigateur ne supporte pas l'audio HTML5.
+        </audio>
+    </div>
+
+    <!-- Bouton retour en haut -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

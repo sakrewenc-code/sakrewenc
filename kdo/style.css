@@ -1,0 +1,1032 @@
+/* Reset et styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    overflow-x: hidden;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f9f7fe 0%, #f0e6ff 100%);
+}
+
+/* Background animé amélioré */
+.animated-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.bubble {
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255, 126, 185, 0.15) 0%, rgba(255, 182, 193, 0.1) 100%);
+    animation: float 15s infinite linear;
+    box-shadow: 0 0 20px rgba(255, 126, 185, 0.1);
+}
+
+.bubble-1 {
+    width: 80px;
+    height: 80px;
+    top: 10%;
+    left: 5%;
+    animation-duration: 25s;
+    animation-delay: 0s;
+}
+
+.bubble-2 {
+    width: 120px;
+    height: 120px;
+    top: 20%;
+    right: 8%;
+    animation-duration: 30s;
+    animation-delay: 2s;
+}
+
+.bubble-3 {
+    width: 60px;
+    height: 60px;
+    top: 60%;
+    left: 10%;
+    animation-duration: 20s;
+    animation-delay: 1s;
+}
+
+.bubble-4 {
+    width: 100px;
+    height: 100px;
+    bottom: 15%;
+    right: 15%;
+    animation-duration: 35s;
+    animation-delay: 3s;
+}
+
+.bubble-5 {
+    width: 70px;
+    height: 70px;
+    top: 40%;
+    right: 20%;
+    animation-duration: 22s;
+    animation-delay: 0.5s;
+}
+
+.bubble-6 {
+    width: 90px;
+    height: 90px;
+    bottom: 30%;
+    left: 5%;
+    animation-duration: 28s;
+    animation-delay: 1.5s;
+}
+
+.bubble-7 {
+    width: 110px;
+    height: 110px;
+    top: 15%;
+    left: 25%;
+    animation-duration: 32s;
+    animation-delay: 2.5s;
+}
+
+.bubble-8 {
+    width: 85px;
+    height: 85px;
+    bottom: 10%;
+    right: 25%;
+    animation-duration: 26s;
+    animation-delay: 1.8s;
+}
+
+.bubble-9 {
+    width: 95px;
+    height: 95px;
+    top: 70%;
+    right: 5%;
+    animation-duration: 29s;
+    animation-delay: 0.8s;
+}
+
+.bubble-10 {
+    width: 75px;
+    height: 75px;
+    top: 50%;
+    left: 15%;
+    animation-duration: 24s;
+    animation-delay: 3.2s;
+}
+
+.floating-heart {
+    position: absolute;
+    color: rgba(255, 126, 185, 0.2);
+    font-size: 24px;
+    animation: floatHeart 20s infinite linear;
+}
+
+.floating-heart:nth-child(11) {
+    top: 15%;
+    left: 85%;
+    animation-duration: 25s;
+}
+
+.floating-heart:nth-child(12) {
+    top: 65%;
+    left: 90%;
+    animation-duration: 30s;
+}
+
+.floating-heart:nth-child(13) {
+    top: 85%;
+    left: 15%;
+    animation-duration: 22s;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg) scale(1);
+        opacity: 0.7;
+    }
+    25% {
+        transform: translateY(-50px) rotate(90deg) scale(1.1);
+        opacity: 0.9;
+    }
+    50% {
+        transform: translateY(-100px) rotate(180deg) scale(1);
+        opacity: 0.7;
+    }
+    75% {
+        transform: translateY(-50px) rotate(270deg) scale(0.9);
+        opacity: 0.5;
+    }
+    100% {
+        transform: translateY(0) rotate(360deg) scale(1);
+        opacity: 0.7;
+    }
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+        opacity: 0.3;
+    }
+    25% {
+        transform: translate(20px, -30px) rotate(90deg);
+        opacity: 0.5;
+    }
+    50% {
+        transform: translate(40px, -10px) rotate(180deg);
+        opacity: 0.7;
+    }
+    75% {
+        transform: translate(20px, 20px) rotate(270deg);
+        opacity: 0.5;
+    }
+    100% {
+        transform: translate(0, 0) rotate(360deg);
+        opacity: 0.3;
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Section Hero - RESPONSIVE */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    padding: 20px;
+}
+
+.hero-content {
+    z-index: 2;
+    position: relative;
+    max-width: 90%;
+}
+
+.main-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    color: #d32f75;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    animation: fadeInDown 1.5s ease-out;
+    line-height: 1.2;
+}
+
+.couple-names {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    color: #5a189a;
+    margin-bottom: 20px;
+    animation: fadeInUp 1.5s ease-out 0.3s both;
+    line-height: 1.3;
+}
+
+.subtitle {
+    font-size: clamp(1rem, 3.5vw, 1.5rem);
+    color: #6d6875;
+    max-width: min(700px, 90%);
+    margin: 0 auto 30px;
+    animation: fadeInUp 1.5s ease-out 0.6s both;
+    line-height: 1.5;
+}
+
+.heart-animation {
+    font-size: clamp(2rem, 6vw, 3rem);
+    color: #ff6b8b;
+    animation: heartbeat 1.5s infinite;
+    margin: 20px auto;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #d32f75;
+    font-size: 0.9rem;
+    animation: bounce 2s infinite;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.scroll-indicator i {
+    font-size: 1.2rem;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateX(-50%) translateY(0);}
+    40% {transform: translateX(-50%) translateY(-10px);}
+    60% {transform: translateX(-50%) translateY(-5px);}
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section message - RESPONSIVE */
+.message-section {
+    padding: clamp(60px, 10vw, 100px) 0;
+    background-color: #fff;
+    position: relative;
+}
+
+.message-container {
+    max-width: min(800px, 90%);
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: clamp(30px, 5vw, 50px);
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 1;
+    backdrop-filter: blur(10px);
+}
+
+.message-header {
+    text-align: center;
+    margin-bottom: clamp(20px, 5vw, 40px);
+}
+
+.message-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    color: #5a189a;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.floral-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(10px, 3vw, 20px);
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+    color: #ff9e80;
+}
+
+.floral-divider i:nth-child(2) {
+    color: #4caf50;
+}
+
+.message-content {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    line-height: 1.7;
+    color: #555;
+}
+
+.message-content p {
+    margin-bottom: clamp(15px, 3vw, 20px);
+}
+
+.message-content strong {
+    color: #d32f75;
+}
+
+.signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    text-align: right;
+    color: #5a189a;
+    margin-top: 30px;
+}
+
+/* Section fleurs - RESPONSIVE */
+.flowers-section {
+    padding: clamp(60px, 10vw, 100px) 0;
+    background: linear-gradient(180deg, #fff 0%, #f9f0ff 100%);
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    color: #5a189a;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.section-subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    color: #6d6875;
+    margin-bottom: clamp(40px, 6vw, 60px);
+    line-height: 1.5;
+}
+
+.flowers-container {
+    height: clamp(300px, 50vw, 500px);
+    margin-bottom: clamp(40px, 6vw, 60px);
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #fdf6ff 0%, #f8edff 100%);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+#flower-canvas {
+    width: 100%;
+    height: 100%;
+}
+
+.mobile-flowers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 20px;
+    padding: 20px;
+}
+
+.mobile-flower {
+    font-size: clamp(3rem, 8vw, 4.5rem);
+    color: #ff6b8b;
+    animation: flowerSpin 15s linear infinite;
+    flex: 1;
+    min-width: 40%;
+    text-align: center;
+}
+
+.mobile-flower:nth-child(2) {
+    color: #ff9e80;
+    animation-duration: 12s;
+    animation-direction: reverse;
+}
+
+.mobile-flower:nth-child(3) {
+    color: #4caf50;
+    animation-duration: 18s;
+}
+
+.mobile-flower:nth-child(4) {
+    color: #d32f75;
+    animation-duration: 20s;
+    animation-direction: reverse;
+}
+
+@keyframes flowerSpin {
+    0% { transform: rotate(0deg) scale(1); }
+    50% { transform: rotate(180deg) scale(1.1); }
+    100% { transform: rotate(360deg) scale(1); }
+}
+
+.flower-meanings {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: clamp(20px, 3vw, 30px);
+    margin-top: 40px;
+    padding: 0 10px;
+}
+
+.meaning {
+    background: white;
+    padding: clamp(20px, 3vw, 25px);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.meaning:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.meaning-icon {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    color: #ff6b8b;
+    margin-bottom: 15px;
+}
+
+.meaning h3 {
+    color: #5a189a;
+    margin-bottom: 10px;
+    font-size: clamp(1.2rem, 2vw, 1.4rem);
+}
+
+.meaning p {
+    color: #6d6875;
+    font-size: clamp(0.85rem, 1.8vw, 0.95rem);
+    line-height: 1.5;
+}
+
+/* Section souvenirs - RESPONSIVE */
+.memories-section {
+    padding: clamp(60px, 10vw, 100px) 0;
+    background-color: #fff;
+}
+
+.wishes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: clamp(20px, 3vw, 30px);
+    margin-top: clamp(30px, 5vw, 50px);
+    padding: 0 10px;
+}
+
+.wish-card {
+    background: linear-gradient(135deg, #fff5f7 0%, #fff0f5 100%);
+    padding: clamp(25px, 3vw, 30px);
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #ffe4ec;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.wish-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.wish-icon {
+    font-size: clamp(2.5rem, 4vw, 3rem);
+    color: #d32f75;
+    margin-bottom: 20px;
+}
+
+.wish-card h3 {
+    color: #5a189a;
+    margin-bottom: 15px;
+    font-size: clamp(1.2rem, 2.5vw, 1.4rem);
+}
+
+.wish-card p {
+    color: #6d6875;
+    line-height: 1.6;
+    font-size: clamp(0.9rem, 2vw, 1rem);
+}
+
+/* Section carte - RESPONSIVE */
+.card-section {
+    padding: clamp(60px, 10vw, 100px) 0;
+    background: linear-gradient(135deg, #f9f7fe 0%, #f0e6ff 100%);
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+    padding: 0 10px;
+}
+
+.new-year-card {
+    width: min(400px, 90vw);
+    height: min(500px, 125vw);
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 1s;
+    cursor: pointer;
+}
+
+.new-year-card:hover {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(25px, 5vw, 40px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+.card-front {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+    color: white;
+    text-align: center;
+}
+
+.card-back {
+    background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.card-header h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    margin-bottom: 10px;
+}
+
+.card-header h4 {
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    font-weight: 400;
+}
+
+.card-flower {
+    font-size: clamp(3rem, 8vw, 5rem);
+    margin: clamp(20px, 4vw, 30px) 0;
+    color: rgba(255, 255, 255, 0.9);
+    animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.card-message {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card-footer {
+    font-size: clamp(0.8rem, 2vw, 0.9rem);
+    opacity: 0.8;
+}
+
+.card-back-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3.5vw, 2rem);
+    margin-bottom: 15px;
+}
+
+.card-back-content p {
+    margin-bottom: clamp(10px, 2vw, 15px);
+    line-height: 1.6;
+    font-size: clamp(0.9rem, 2.2vw, 1rem);
+}
+
+.card-signature {
+    margin-top: 20px;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+}
+
+/* Footer - RESPONSIVE */
+.footer {
+    background: linear-gradient(135deg, #5a189a 0%, #7b2cbf 100%);
+    color: white;
+    padding: clamp(40px, 8vw, 80px) 0 clamp(20px, 4vw, 40px);
+    text-align: center;
+}
+
+.footer-content {
+    max-width: min(800px, 90%);
+    margin: 0 auto;
+}
+
+.footer-message {
+    margin-bottom: clamp(25px, 5vw, 40px);
+}
+
+.footer-message h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.footer-message p {
+    font-size: clamp(1rem, 2.2vw, 1.1rem);
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.footer-names {
+    margin: clamp(25px, 5vw, 40px) 0;
+}
+
+.footer-names h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2.2rem, 6vw, 3.5rem);
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.footer-names p {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: clamp(15px, 3vw, 30px);
+    margin: clamp(25px, 5vw, 40px) 0;
+    flex-wrap: wrap;
+}
+
+.icon-circle {
+    width: clamp(50px, 8vw, 60px);
+    height: clamp(50px, 8vw, 60px);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(1.5rem, 3vw, 1.8rem);
+    transition: all 0.3s ease;
+}
+
+.icon-circle:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.copyright {
+    margin-top: clamp(25px, 5vw, 40px);
+    padding-top: clamp(15px, 3vw, 20px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: clamp(0.8rem, 2vw, 0.9rem);
+    opacity: 0.8;
+}
+
+.mobile-note {
+    font-size: 0.8rem;
+    opacity: 0.6;
+    margin-top: 5px;
+}
+
+/* Contrôle audio */
+.audio-control {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+}
+
+#music-toggle {
+    background: linear-gradient(135deg, #ff6b8b 0%, #ff9e80 100%);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+#music-toggle:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.music-text {
+    display: inline;
+}
+
+/* Bouton retour en haut */
+.back-to-top {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #5a189a 0%, #7b2cbf 100%);
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 99;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* RESPONSIVE DESIGN AVANCÉ */
+/* Petits smartphones (portrait) */
+@media (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+    
+    .container {
+        padding: 0 10px;
+    }
+    
+    .hero-section {
+        padding: 10px;
+    }
+    
+    .heart-animation {
+        margin: 15px auto;
+    }
+    
+    .scroll-indicator {
+        bottom: 20px;
+        font-size: 0.8rem;
+    }
+    
+    .message-container {
+        padding: 25px;
+    }
+    
+    .flower-meanings {
+        grid-template-columns: 1fr;
+    }
+    
+    .wishes-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .music-text {
+        display: none;
+    }
+    
+    #music-toggle {
+        padding: 12px;
+        width: 50px;
+        height: 50px;
+        justify-content: center;
+    }
+    
+    .back-to-top {
+        bottom: 70px;
+    }
+}
+
+/* Smartphones (paysage) */
+@media (min-width: 481px) and (max-width: 767px) {
+    .flower-meanings {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .wishes-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tablettes */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .flower-meanings {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Orientation paysage sur mobiles */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        min-height: 150vh;
+    }
+    
+    .scroll-indicator {
+        bottom: 10px;
+    }
+    
+    .flowers-container {
+        height: 300px;
+    }
+}
+
+/* Réduire les animations pour les préférences utilisateur */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .animated-bg,
+    .bubble,
+    .floating-heart {
+        display: none;
+    }
+}
+
+/* Mode sombre automatique */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        color: #f0f0f0;
+    }
+    
+    .message-section,
+    .memories-section {
+        background-color: #1e1e2e;
+    }
+    
+    .message-container,
+    .meaning,
+    .wish-card {
+        background: rgba(30, 30, 46, 0.9);
+        color: #f0f0f0;
+    }
+    
+    .flowers-section {
+        background: linear-gradient(180deg, #1e1e2e 0%, #2a2a3e 100%);
+    }
+    
+    .flowers-container {
+        background: linear-gradient(135deg, #2a2a3e 0%, #1e1e2e 100%);
+    }
+    
+    .message-content,
+    .meaning p,
+    .wish-card p {
+        color: #d0d0d0;
+    }
+    
+    .subtitle,
+    .section-subtitle {
+        color: #b0b0b0;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .meaning:hover,
+    .wish-card:hover,
+    .icon-circle:hover,
+    #music-toggle:hover,
+    .back-to-top:hover {
+        transform: none;
+    }
+    
+    .new-year-card:hover {
+        transform: none;
+    }
+    
+    .new-year-card:active {
+        transform: rotateY(180deg);
+    }
+}
+
+/* Améliorations pour l'interaction tactile sur mobile */
+@media (hover: none) and (pointer: coarse) {
+    .new-year-card {
+        cursor: pointer;
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);
+        transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), 
+                    box-shadow 0.3s ease;
+    }
+    
+    .new-year-card:active {
+        transform: scale(0.98) rotateY(180deg);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+    
+    /* Feedback visuel pour la carte au toucher */
+    .card-front, .card-back {
+        transition: box-shadow 0.2s ease;
+    }
+    
+    .new-year-card.touch-active .card-front,
+    .new-year-card.touch-active .card-back {
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+    }
+    
+    /* Améliorer les boutons sur mobile */
+    #music-toggle:active,
+    .back-to-top:active {
+        transform: scale(0.95);
+    }
+}
+
+/* Animation spécifique pour le retournement de carte */
+@keyframes cardFlip {
+    0% {
+        transform: rotateY(0deg);
+    }
+    100% {
+        transform: rotateY(180deg);
+    }
+}
+
+@keyframes cardFlipBack {
+    0% {
+        transform: rotateY(180deg);
+    }
+    100% {
+        transform: rotateY(0deg);
+    }
+}
+
+/* Classe pour l'animation de flip */
+.card-flip-animation {
+    animation: cardFlip 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.card-flip-back-animation {
+    animation: cardFlipBack 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Assurer que la carte reste interactive */
+.new-year-card {
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.new-year-card.flipped {
+    transform: rotateY(180deg);
+}
